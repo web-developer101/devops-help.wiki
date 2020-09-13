@@ -1,0 +1,1 @@
+*trying to get certified for microsoft then go through this page to find the answers you need*
