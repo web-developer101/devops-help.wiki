@@ -11,8 +11,13 @@ Welcome to the devops-help wiki!
 
 | details | header | head |
 | --- | --- | --- |
+| more | more  | more |
+
+| details | header | head |
+| --- | --- | --- |
 | content | more content | text |
 | [learn more...]( "") | [learn more...]( "") | [learn more...]( "") |
+
 
 ### algorithms
  *stuff i'm working on at the moment*
